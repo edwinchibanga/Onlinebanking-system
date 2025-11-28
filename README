@@ -1,0 +1,65 @@
+# Online Banking System
+
+
+### Core Features
+1. **User Registration**
+   - Create new bank accounts with unique account numbers
+   - Store full name, password, and initial deposit
+   - Automatic account number generation (ACC10000 format)
+
+2. **Secure Login System**
+   - Password masking (characters displayed as asterisks)
+   - Authentication before accessing account features
+
+3. **Fund Deposit**
+   - Add money to account with validation
+   - Real-time balance updates
+   - Transaction confirmation
+
+4. **Fund Withdrawal**
+   - Withdraw money with sufficient balance check
+   - Prevent overdrafts
+   - Transaction confirmation
+
+5. **Online Fund Transfer**
+   - Transfer funds between accounts
+   - Validate target account existence
+   - Prevent self-transfers
+   - Sufficient balance verification
+
+6. **Password Management**
+   - Secure password change functionality
+   - Current password verification
+   - Password confirmation for changes
+
+7. **Account Details Display**
+   - View account information
+   - Passwords never displayed in plain text
+   - Current balance visibility
+
+### Advanced Features (Bonus)
+1. **File Handling**
+   - Persistent data storage in binary format
+   - Automatic data loading on startup
+   - Real-time data saving after transactions
+
+2. **Input Validation**
+   - Comprehensive error handling
+   - Input sanitization
+   - User-friendly error messages
+
+3. **Security Features**
+   - Password masking during input
+   - Secure password storage
+   - Session management
+
+4. **User Experience**
+   - Clean, organized menu system
+   - Clear navigation prompts
+   - Transaction confirmations
+
+## How to Run the Program
+
+
+- C compiler (GCC recommended)
+- Terminal/Command Prompt access
